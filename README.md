@@ -1,41 +1,41 @@
 # 🔥 GitHub Star 增长最快项目追踪
 
-> 📅 数据更新于 2026-12-14 20:19（每日自动更新）
+> 📅 数据更新于 2026-12-15 23:59（每日自动更新）
 
 ## 📈 Top 30（按 24 小时 Star 增长量）
 
 | 排名 | 项目 | 语言 | Stars | 24h 增长 | 状态 |
 |------|------|------|-------|---------|------|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | 182,670 | +3317 (1.85%) 🚀 | 👁️ |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | 213,100 | +1441 (0.68%) 🚀 | 👁️ |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 499,398 | +1150 (0.23%) 🚀 | 👁️ |
-| 4 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 127,808 | +948 (0.75%) 🚀 | 👁️ |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 347,104 | +888 (0.26%) 🚀 | 👁️ |
-| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | JavaScript | 110,247 | +742 (0.68%) 🚀 | 👁️ |
-| 7 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 272,214 | +679 (0.25%) 🚀 | 👁️ |
-| 8 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | TypeScript | 295,017 | +603 (0.2%) 🚀 | 👁️ |
-| 9 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 337,805 | +583 (0.17%) 🚀 | 👁️ |
-| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 322,858 | +554 (0.17%) 🚀 | 👁️ |
-| 11 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 322,858 | +554 (0.17%) 🚀 | 👁️ |
-| 12 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | 126,520 | +466 (0.37%) 📈 | 👁️ |
-| 13 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Unknown | 140,522 | +462 (0.33%) 📈 | 👁️ |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | 163,728 | +461 (0.28%) 📈 | 👁️ |
-| 15 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TypeScript | 121,902 | +399 (0.33%) 📈 | 👁️ |
-| 16 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | 160,915 | +386 (0.24%) 📈 | 👁️ |
-| 17 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | C | 157,697 | +353 (0.22%) 📈 | 👁️ |
-| 18 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 220,364 | +352 (0.16%) 📈 | 👁️ |
-| 19 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | JavaScript | 129,272 | +345 (0.27%) 📈 | 👁️ |
-| 20 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Unknown | 346,218 | +333 (0.1%) 📈 | 👁️ |
-| 21 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python | 215,528 | +320 (0.15%) 📈 | 👁️ |
-| 22 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Rust | 161,229 | +303 (0.19%) 📈 | 👁️ |
-| 23 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 120,320 | +284 (0.24%) 📈 | 👁️ |
-| 24 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | TypeScript | 164,474 | +280 (0.17%) 📈 | 👁️ |
-| 25 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Rust | 233,066 | +256 (0.11%) 📈 | 👁️ |
-| 26 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | Rust | 135,366 | +240 (0.18%) 📈 | 👁️ |
-| 27 | [openai/codex](https://github.com/openai/codex) | Rust | 138,476 | +236 (0.17%) 📈 | 👁️ |
-| 28 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Python | 340,116 | +227 (0.07%) 📈 | 👁️ |
-| 29 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Go | 126,747 | +214 (0.17%) 📈 | 👁️ |
-| 30 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | Go | 199,589 | +204 (0.1%) 📈 | 👁️ |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | 185,961 | +3291 (1.8%) 🚀 | 👁️ |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 500,567 | +1169 (0.23%) 🚀 | 👁️ |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 348,252 | +1148 (0.33%) 🚀 | 👁️ |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | 213,916 | +816 (0.38%) 🚀 | 👁️ |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 273,003 | +789 (0.29%) 🚀 | 👁️ |
+| 6 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | JavaScript | 110,946 | +699 (0.63%) 🚀 | 👁️ |
+| 7 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 338,496 | +691 (0.2%) 🚀 | 👁️ |
+| 8 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 128,479 | +671 (0.53%) 🚀 | 👁️ |
+| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 323,470 | +612 (0.19%) 🚀 | 👁️ |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 323,470 | +612 (0.19%) 🚀 | 👁️ |
+| 11 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | TypeScript | 295,578 | +561 (0.19%) 🚀 | 👁️ |
+| 12 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | C | 158,195 | +498 (0.32%) 📈 | 👁️ |
+| 13 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | 161,386 | +471 (0.29%) 📈 | 👁️ |
+| 14 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Unknown | 140,960 | +438 (0.31%) 📈 | 👁️ |
+| 15 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | 126,941 | +421 (0.33%) 📈 | 👁️ |
+| 16 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | 164,132 | +404 (0.25%) 📈 | 👁️ |
+| 17 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | JavaScript | 129,668 | +396 (0.31%) 📈 | 👁️ |
+| 18 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 220,743 | +379 (0.17%) 📈 | 👁️ |
+| 19 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Unknown | 346,576 | +358 (0.1%) 📈 | 👁️ |
+| 20 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 120,649 | +329 (0.27%) 📈 | 👁️ |
+| 21 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Rust | 161,551 | +322 (0.2%) 📈 | 👁️ |
+| 22 | [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | TypeScript | 164,790 | +316 (0.19%) 📈 | 👁️ |
+| 23 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Rust | 233,355 | +289 (0.12%) 📈 | 👁️ |
+| 24 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Python | 215,816 | +288 (0.13%) 📈 | 👁️ |
+| 25 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TypeScript | 122,184 | +282 (0.23%) 📈 | 👁️ |
+| 26 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | Jupyter Notebook | 78,338 | +274 (0.35%) 📈 | 👁️ |
+| 27 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python | 202,121 | +234 (0.12%) 📈 | 👁️ |
+| 28 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | Rust | 135,589 | +223 (0.16%) 📈 | 👁️ |
+| 29 | [vinta/awesome-python](https://github.com/vinta/awesome-python) | Python | 340,329 | +213 (0.06%) 📈 | 👁️ |
+| 30 | [garrytan/gstack](https://github.com/garrytan/gstack) | TypeScript | 144,208 | +192 (0.13%) 📈 | 👁️ |
 
 ---
 
